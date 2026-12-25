@@ -1,0 +1,6 @@
+check_name,bad_rows
+orders without a customer,0
+orders without items,0
+order before signup,0
+zero or negative quantity or price,0
+unknown order status,0

@@ -1,0 +1,6 @@
+segment,customers,customer_pct,revenue_pct,avg_revenue,avg_recency_days
+1 Loyal,622,11.2,24.7,2853381.0,55.0
+"2 Loyal, at risk",341,6.2,12.2,2572566.0,206.0
+3 Developing,1316,23.8,28.4,1553690.0,137.0
+"4 Recent, one order",1446,26.1,15.5,773333.0,59.0
+"5 Lapsed, one order",1806,32.7,19.2,766150.0,244.0
